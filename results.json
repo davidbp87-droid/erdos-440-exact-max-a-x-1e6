@@ -3,27 +3,36 @@
   {
    "x": 1000,
    "max_A": 54,
-   "end": 960,
+   "terms": 59,
+   "bad_pairs": 4,
+   "end": 900,
    "ratio": 1.70763
   },
   {
    "x": 10000,
-   "max_A": 178,
-   "end": 9240,
-   "ratio": 1.78
+   "max_A": 179,
+   "terms": 199,
+   "bad_pairs": 19,
+   "end": 9348,
+   "ratio": 1.79
   },
   {
    "x": 100000,
-   "max_A": 573,
-   "end": 90720,
-   "ratio": 1.811985
+   "max_A": 576,
+   "terms": 620,
+   "bad_pairs": 43,
+   "end": 99300,
+   "ratio": 1.821472
   },
   {
    "x": 1000000,
-   "max_A": 1835,
-   "end": 997920,
-   "ratio": 1.835
+   "max_A": 1840,
+   "terms": 1945,
+   "bad_pairs": 104,
+   "end": 998700,
+   "ratio": 1.84
   }
  ],
- "erdos_szemeredi_c_approx": 1.86
+ "erdos_szemeredi_c_approx": 1.86,
+ "note": "Corrected 2026-12-26: A(x) counts all good neighbouring pairs, bad pairs allowed between good runs; see FOLLOWUP.md."
 }
